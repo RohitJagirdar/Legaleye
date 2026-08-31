@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# FAISS and Embedding Index Artifacts
+*.faiss
+*.npy
+
+# Streamlit secrets
+.streamlit/secrets.toml
