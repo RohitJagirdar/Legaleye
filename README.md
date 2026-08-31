@@ -6,11 +6,11 @@
 
 ##  Features
 
-- ✅ Extracts individual clauses from uploaded PDF contracts
-- ✅ Classifies clauses using fine-tuned Legal-BERT (`nlpaueb/legal-bert-base-uncased`)
-- ✅ Retrieves top-5 similar clauses from LEDGAR dataset using FAISS
-- ✅ Generates human-readable explanations using Gemini API
-- ✅ Interactive and accessible frontend using Streamlit
+- Extracts individual clauses from uploaded PDF contracts
+- Classifies clauses using fine-tuned Legal-BERT (`nlpaueb/legal-bert-base-uncased`)
+- Retrieves top-5 similar clauses from LEDGAR dataset using FAISS
+- Generates human-readable explanations using Gemini API
+- Interactive and accessible frontend using Streamlit
 
 ---
 
